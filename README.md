@@ -1,4 +1,6 @@
 
 #Pedro Pablo Ortiz
-##Primer conmit
+##Primer commit
 ### Exitoso 
+
+cambio de rama a la primera rama 
